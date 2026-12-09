@@ -1,4 +1,4 @@
-// Package vive is the official Go client for the Vive messaging API.
+// Package vive is the official Go client for the RoutMe messaging API.
 package vive
 
 import (
@@ -19,11 +19,11 @@ import (
 )
 
 const (
-	DefaultBaseURL = "https://app.getvive.ai"
+	DefaultBaseURL = "https://api.routme.io"
 	userAgent      = "vive-go/1.0"
 )
 
-// Client talks to the Vive messaging API.
+// Client talks to the RoutMe messaging API.
 type Client struct {
 	apiKey     string
 	baseURL    string
@@ -424,7 +424,7 @@ func VerifyWebhookSignature(rawBody []byte, signatureHeader, signingSecret strin
 	return hmac.Equal([]byte(signatureHeader), []byte(expected))
 }
 
-// WebhookEvent is the envelope Vive delivers to your endpoint.
+// WebhookEvent is the envelope RoutMe delivers to your endpoint.
 type WebhookEvent struct {
 	Event string          `json:"event"`
 	Data  json.RawMessage `json:"data"`
