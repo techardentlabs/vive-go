@@ -20,7 +20,7 @@ import (
 
 const (
 	DefaultBaseURL = "https://api.routme.io"
-	userAgent      = "vive-go/1.0"
+	userAgent      = "vive-go/1.1"
 )
 
 // Client talks to the RoutMe messaging API.
