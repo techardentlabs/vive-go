@@ -1,6 +1,6 @@
 # SDKs
 
-Official clients for the Vive messaging API. Each one gives you typed requests and
+Official clients for the RoutMe messaging API. Each one gives you typed requests and
 responses, error classes you can branch on, automatic retries with backoff for `429` and
 `5xx`, and constant-time webhook signature verification.
 
